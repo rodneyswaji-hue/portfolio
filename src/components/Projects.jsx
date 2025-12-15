@@ -14,13 +14,14 @@ const projects = [
     desc: 'Car dealership website with inventory management, search, and user reviews.',
     tech: ['React', 'Tailwind', 'Firebase'],
     link: 'https://github.com/rodneyswaji-hue/Sanluis-Car-Shop',
-    website: 'https://sanluis-car-shop.vercel.app/'
+    website: 'https://sanluisautoshopcargarauge.vercel.app/'
   },
   {
-    title: 'Phone Store',
+    title: 'Apartment Manager',
     desc: 'A modern, responsive landing page template with smooth animations and a clean design.',
     tech: ['React'],
-    link: '#'
+    link: 'https://github.com/rodneyswaji-hue/apartmentManagement_2.git',
+    website: 'https://vercel.com/rodney-s-projects-5896e66a/apartment-management-2'
   }
 ]
 
