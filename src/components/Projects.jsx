@@ -21,7 +21,7 @@ const projects = [
     desc: 'A modern, responsive landing page template with smooth animations and a clean design.',
     tech: ['React'],
     link: 'https://github.com/rodneyswaji-hue/apartmentManagement_2.git',
-    website: 'https://vercel.com/rodney-s-projects-5896e66a/apartment-management-2'
+    website: 'https://apartment-management-2.vercel.app/'
   }
 ]
 
